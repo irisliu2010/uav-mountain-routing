@@ -1,5 +1,7 @@
 # Energy-Efficient UAV Route Planning over Mountainous Terrain
 
+> **Read the story behind this project ([`RESEARCH_NOTES.md`](RESEARCH_NOTES.md)):** How a hike at Mount Huangshan sparked the problem, how a suspected payload-sweep bug led to Proposition 1, the numerical hurdles along the way, and the open questions driving the next phase.
+
 A compact, reproducible **SciPy** implementation of the trajectory-optimization
 model described in the paper *"Energy-Efficient Route Planning for Delivery UAVs
 over Mountainous Terrain: A Trajectory Optimization Approach"* (Iris Liu).
