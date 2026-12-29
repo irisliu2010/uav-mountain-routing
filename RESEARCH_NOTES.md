@@ -48,7 +48,7 @@ Once the climb-only model was working, I built five synthetic 15 km × 15 km mou
 
 Only after all of that did I go back to Mount Huangshan with the real ASTER elevation data. Closing that loop felt good. One thing jumped right out: raising the legal altitude ceiling from 120 m to 300 m cut total energy on one Huangshan route by about 12%, even though the horizontal path length barely moved. The reason is simple once you look at the profile, at 120 m, the drone is forced to dip down into valleys to stay under the ceiling and then climb right back out; at 300 m, it just bridges the valley.
 
-I ended up writing a 27-page paper, packaging the whole thing as a clean open-source SciPy repo (`uav-mountain-routing`) so every table and figure regenerates from scratch on a laptop. Looking back, what sticks with me is what the tool didn't do: it didn't go up a mountain and notice the problem, and when those payload-sweep numbers came back suspiciously clean, it didn't stop and ask whether the physics had quietly broken.
+I ended up writing a 23-page paper, packaging the whole thing as a clean open-source SciPy repo (`uav-mountain-routing`) so every table and figure regenerates from scratch on a laptop. Looking back, what sticks with me is what the tool didn't do: it didn't go up a mountain and notice the problem, and when those payload-sweep numbers came back suspiciously clean, it didn't stop and ask whether the physics had quietly broken.
 
 Sitting with the finished paper, though, what bothers me most now are all the places where it stops short.
 
@@ -56,7 +56,7 @@ First, my paper is a jazz chart, not a solo. It gives you a static line on a map
 
 Second, there's the sensor problem, and this one kind of shook me. When I checked the ASTER satellite DEM against the surveyed summit of Mount Huangshan, the satellite data put the peak about 65 meters too low, and meanwhile my optimizer was enforcing a 30-meter ground clearance on top of it. Every number in the case study came through an instrument I've never touched. I can prove theorems about a model, sure, but I still don't really know what a sensor does on a bad day. A drone flying alone in the mountains doesn't just need to plan, it has to know how far to trust what it's measuring.
 
-And last, the part I keep coming back to from that first day on the steps. The porters on Huangshan are not in the room where drone routes get designed. I wrote 27 pages of math, and there isn't a single line in them that puts a porter at the controls. Technology doesn't hand itself to the people it's supposed to help. Cost, training, rules, trust, who actually gets hired, none of that falls out of an objective function.
+And last, the part I keep coming back to from that first day on the steps. The porters on Huangshan are not in the room where drone routes get designed. I wrote 23 pages of math, and there isn't a single line in them that puts a porter at the controls. Technology doesn't hand itself to the people it's supposed to help. Cost, training, rules, trust, who actually gets hired, none of that falls out of an objective function.
 
 What this project made hard to ignore is that theory doesn't land on its own. If I had stayed at my desk, I would have solved something neat that nobody on that mountain actually needed. The only reason the math meant anything was that I walked up to real people and asked what breaks on a normal day, what's heavy, what gets in the way. The people an engineering decision lands on are almost always the ones nobody remembered to ask.
 
