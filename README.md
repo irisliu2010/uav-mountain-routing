@@ -3,8 +3,8 @@
 > **Read the story behind this project ([`RESEARCH_NOTES.md`](RESEARCH_NOTES.md)).**
 
 A compact, reproducible **SciPy** implementation of the trajectory-optimization
-model described in the paper *"Energy-Efficient Route Planning for Delivery UAVs
-over Mountainous Terrain: A Trajectory Optimization Approach"* (Iris Liu).
+model described in the paper [*"Energy-Efficient Route Planning for Delivery UAVs
+over Mountainous Terrain: A Trajectory Optimization Approach"*](paper.pdf) ([PDF](paper.pdf)) (Iris Liu).
 
 The code formulates single-origin / single-destination delivery routing over
 rough terrain as a continuous-time energy-minimization problem, discretizes it
